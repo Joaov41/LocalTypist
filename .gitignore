@@ -1,0 +1,10 @@
+.build/
+dist/
+.vendor/
+example/
+.codex/
+.DS_Store
+LocalTypist_All_Code_For_Claude.txt
+*.xcuserdatad/
+*.xcuserstate
+*.log
